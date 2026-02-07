@@ -1,9 +1,15 @@
+:root{
+	--bg-0: light-dark(#fff, #000);
+	--bg-1: light-dark(#efefef, #111);
+	--fg-0: light-dark(#333, #ccc);
+	--fg-1: light-dark(#666, #999);
+}
 body{
 	margin:0;
-	color:#333;
+	color:var(--fg-0);
 	/*font:14px/16px "signika" ,Arial, Helvetica, sans-serif;*/
 	font:14px/16px "DejaVu Sans", Arial, Helvetica, sans-serif;
-	background:#fff;
+	background:var(--bg-0);
 }
 
 h1 {
@@ -82,10 +88,10 @@ fieldset{
 	align-items:center;
 	margin:5px 0 5px 25px;
 }
-#nav a{color:#999;}
+#nav a{color:var(--fg-1);}
 #nav a:hover,
 #nav .active a{
-	color:#333;
+	color:var(--fg-0);
 	text-decoration:none;
 }
 #nav .home a{
@@ -608,8 +614,8 @@ a.btn-purple:hover {
 }
 .developers-block .text-block p{margin:0 0 17px;}
 footer{
-	background:#efefef;
-	color:#5f5f5f;
+	background:var(--bg-1);
+	color:var(--fg-1);
 }
 .footer-holder{
 	max-width:968px;
@@ -631,7 +637,7 @@ footer{
 }
 .panel-column h3{
 	margin:0 0 15px;
-	color:#666;
+	color:var(--fg-1);
 	font-size:16px;
 	line-height:20px;
 }
